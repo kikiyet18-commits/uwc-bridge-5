@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>UWC Bridge — Student Peer Support & Cultural Exchange</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <!-- Logo SVG -->
+      <svg class="logo" viewBox="0 0 64 64" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#32d9c1"/>
+            <stop offset="1" stop-color="#1e9e85"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="2" width="60" height="60" rx="12" fill="url(#lg)"/>
+        <g fill="#fff">
+          <circle cx="22" cy="26" r="6"/>
+          <circle cx="42" cy="26" r="6"/>
+          <path d="M14 44c4-6 10-9 18-9s14 3 18 9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+        </g>
+      </svg>
+      <div>
+        <div class="brand-top" data-i18n="brand">UWC Bridge</div>
+        <div class="brand-bottom" data-i18n="brandTag">Students supporting students</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <button class="nav-item active" data-target="home"><span class="ico">🏠</span><span data-i18n="nav.home">Home</span></button>
+      <button class="nav-item" data-target="about"><span class="ico">ℹ️</span><span data-i18n="nav.about">About</span></button>
+      <button class="nav-item" data-target="activities"><span class="ico">🧩</span><span data-i18n="nav.activities">Activities</span></button>
+      <button class="nav-item" data-target="team"><span class="ico">👥</span><span data-i18n="nav.team">Team</span></button>
+      <button class="nav-item" data-target="resources"><span class="ico">📚</span><span data-i18n="nav.resources">Resources</span></button>
+      <button class="nav-item" data-target="events"><span class="ico">📅</span><span data-i18n="nav.events">Events</span></button>
+      <button class="nav-item" data-target="podcast"><span class="ico">🎙️</span><span data-i18n="nav.podcast">Podcast</span></button>
+      <button class="nav-item" data-target="contact"><span class="ico">✉️</span><span data-i18n="nav.contact">Contact</span></button>
+    </nav>
+
+    <div class="lang">
+      <label for="langSel" data-i18n="lang.label">Language</label>
+      <div class="lang-controls">
+        <select id="langSel"></select>
+        <button id="applyLang" class="btn-pill" title="Apply">⟲</button>
+      </div>
+      <div class="copyright" data-i18n="footer">© 2025 UWC Bridge</div>
+    </div>
+  </aside>
+
+  <main class="content">
+    <!-- HOME / HERO -->
+    <section id="home" class="section hero">
+      <img class="hero-bg" src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?q=80&w=1600&auto=format&fit=crop" alt="Students collaborating"/>
+      <div class="overlay"></div>
+      <div class="hero-inner">
+        <h1 class="title" data-i18n="hero.title">UWC Bridge</h1>
+        <p class="subtitle" data-i18n="hero.tag">Student Peer Support & Cultural Exchange</p>
+        <p class="lead" data-i18n="hero.lead">A student-led initiative fostering harmony, peer support, and cross-cultural exchange inside UWC.</p>
+
+        <div class="cards">
+          <div class="card">
+            <div class="card-ico">🎬</div>
+            <h3 data-i18n="cards.c1t">Virtual Cultural Exchange Lab</h3>
+            <p data-i18n="cards.c1d">Interactive showcases and online meetups for quick connection.</p>
+          </div>
+          <div class="card">
+            <div class="card-ico">🤝</div>
+            <h3 data-i18n="cards.c2t">Conflict-to-Connection Workshops</h3>
+            <p data-i18n="cards.c2d">Role-play & activities to turn conflict into collaboration.</p>
+          </div>
+          <div class="card">
+            <div class="card-ico">🌍</div>
+            <h3 data-i18n="cards.c3t">Culture in Action Missions</h3>
+            <p data-i18n="cards.c3d">Weekly challenges mixing traditions and experiences.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h2 class="section-title" data-i18n="about.h">About the Club</h2>
+      <div class="text-block">
+        <p data-i18n="about.p1">Our club helps students quickly build harmony and trust.</p>
+        <p data-i18n="about.p2">A student-run peer-support team will be guided initially by UWC specialists to learn psychological first aid and responsible listening.</p>
+        <p data-i18n="about.p3">Students helping students — sharing knowledge, easing pressure, and creating a positive environment for everyone.</p>
+        <div class="highlights">
+          <span class="badge" data-i18n="about.badge1">Peer-led wellbeing</span>
+          <span class="badge" data-i18n="about.badge2">Fast newcomer integration</span>
+          <span class="badge" data-i18n="about.badge3">Collaborative language learning</span>
+          <span class="badge" data-i18n="about.badge4">Global cultural exchange</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACTIVITIES -->
+    <section id="activities" class="section">
+      <h2 class="section-title" data-i18n="activities.h">Activities</h2>
+      <div class="grid">
+        <article class="program">
+          <img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?q=80&w=1600&auto=format&fit=crop" alt="Environmental action"/>
+          <h3 data-i18n="activities.a1">Environmental Projects</h3>
+          <p data-i18n="activities.a1d">Tree planting, recycling, student science labs serving UWC communities.</p>
+        </article>
+        <article class="program">
+          <img src="https://images.unsplash.com/photo-1516259762381-22954d7d3ad2?q=80&w=1600&auto=format&fit=crop" alt="Language learning"/>
+          <h3 data-i18n="activities.a2">Peer English Support</h3>
+          <p data-i18n="activities.a2d">Friendly sessions led by student volunteers to help new students acclimatize.</p>
+        </article>
+        <article class="program">
+          <img src="https://images.unsplash.com/photo-1515165562835-c3b8e9439a2c?q=80&w=1600&auto=format&fit=crop" alt="Peer support"/>
+          <h3 data-i18n="activities.a3">Support Circles</h3>
+          <p data-i18n="activities.a3d">Safe spaces for dialogue and resilience-building run by trained students.</p>
+        </article>
+        <article class="program">
+          <img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?q=80&w=1600&auto=format&fit=crop" alt="Cultural showcase"/>
+          <h3 data-i18n="activities.a4">Cultural Showcases</h3>
+          <p data-i18n="activities.a4d">Cultural nights, podcasts, and cross-UWC collaborations.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section id="team" class="section">
+      <h2 class="section-title" data-i18n="team.h">Our Team</h2>
+      <div class="team-list">
+        <div class="member">
+          <div class="avatar">KR</div>
+          <div>
+            <div class="value">Karim Raafat</div>
+            <div class="muted" data-i18n="team.kRole">Founder & Coordinator</div>
+          </div>
+        </div>
+        <div class="member">
+          <div class="avatar">MM</div>
+          <div>
+            <div class="value">Mostafa Mahmoud</div>
+            <div class="muted" data-i18n="team.mRole">Programs & Events</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESOURCES -->
+    <section id="resources" class="section">
+      <h2 class="section-title" data-i18n="resources.h">Resources</h2>
+      <ul class="links">
+        <li><span data-i18n="resources.r1">Mini-course for Peer Support Team (intro)</span><a class="btn" href="#">Open</a></li>
+        <li><span data-i18n="resources.r2">Student research & articles</span><a class="btn" href="#">Open</a></li>
+        <li><span data-i18n="resources.r3">Useful links on environment & education</span><a class="btn" href="#">Open</a></li>
+      </ul>
+    </section>
+
+    <!-- EVENTS -->
+    <section id="events" class="section">
+      <h2 class="section-title" data-i18n="events.h">Events Calendar</h2>
+      <div class="table-wrap">
+        <table class="table">
+          <thead>
+            <tr>
+              <th data-i18n="events.date">Date</th>
+              <th data-i18n="events.title">Event</th>
+              <th data-i18n="events.where">Location</th>
+              <th data-i18n="events.type">Type</th>
+            </tr>
+          </thead>
+          <tbody id="eventsBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- PODCAST -->
+    <section id="podcast" class="section">
+      <h2 class="section-title" data-i18n="pod.h">Student Podcast</h2>
+      <p class="muted" data-i18n="pod.p">Students share their stories, goals, and experiences—audio or video.</p>
+      <div class="episodes" id="episodes"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <h2 class="section-title" data-i18n="contact.h">Contact</h2>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="label" data-i18n="contact.fbLabel">Facebook</div>
+          <div class="value">Karim Raafat El-Shershaby</div>
+        </div>
+        <div class="contact-card">
+          <div class="label" data-i18n="contact.emailLabel">Email</div>
+          <div class="value">uwcbridge.club@example.com</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
